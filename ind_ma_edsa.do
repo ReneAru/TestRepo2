@@ -339,6 +339,9 @@ margins, dydx(*)
 
 logit ind_ma i.area b4.departamento  
 
+//no se si esta bien
+
+logit ind_ma i.area b4.departamentov2
 
 
 
