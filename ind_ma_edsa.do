@@ -335,3 +335,10 @@ logit ind_ma i.area b4.departamento b3.niv_ed_g t_hijos i.condact_m
 
 margins, dydx(*)
 
+
+
+logit ind_ma i.area b4.departamento  
+
+
+
+
